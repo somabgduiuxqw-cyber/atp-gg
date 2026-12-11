@@ -1,0 +1,6 @@
+*.apk
+*.dex
+*.iml
+.gradle/
+build/
+local.properties

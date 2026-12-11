@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<android.ext.TimeJumpPanel android:orientation="horizontal"
+                      android:background="@drawable/nexus_bg_float_badge"
+                      android:padding="12.0dp"
+                      android:layout_width="wrap_content"
+                      android:layout_height="wrap_content" xmlns:android="http://schemas.android.com/apk/res/android">
+  <android.fix.Button android:textSize="@dimen/button_text_size"
+                      android:textColor="@color/nexus_text"
+                      android:id="@id/time_jump_last"
+                      android:background="@drawable/nexus_bg_float_button"
+                      android:layout_width="wrap_content"
+                      android:layout_height="wrap_content"
+                      android:minWidth="24.0dp"
+                      android:text="1"
+                      android:contentDescription="@string/nexus_str_float_time_jump_last"
+                      android:textAllCaps="false" />
+  <android.fix.Button android:textSize="@dimen/button_text_size"
+                      android:textColor="@color/nexus_text"
+                      android:id="@id/time_jump"
+                      android:background="@drawable/nexus_bg_float_button"
+                      android:layout_width="wrap_content"
+                      android:layout_height="wrap_content"
+                      android:minWidth="24.0dp"
+                      android:text="..."
+                      android:contentDescription="@string/nexus_str_float_time_jump"
+                      android:textAllCaps="false" />
+</android.ext.TimeJumpPanel>

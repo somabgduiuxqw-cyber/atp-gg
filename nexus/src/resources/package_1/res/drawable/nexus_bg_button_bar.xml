@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<inset android:drawable="@drawable/nexus_bg_button"
+       android:insetLeft="3.0dp"
+       android:insetRight="3.0dp" xmlns:android="http://schemas.android.com/apk/res/android" />

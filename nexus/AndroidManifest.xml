@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<manifest android:versionCode="1"
+          android:versionName="1.0.0"
+          android:r0x01010572="23"
+          android:r0x01010573="6.0-2438415"
+          cache="Application"
+          package="org.vekendian.nexus"
+          plague="black"
+          platformBuildVersionCode="23"
+          platformBuildVersionName="6.0-2438415" xmlns:android="http://schemas.android.com/apk/res/android">
+  <uses-sdk android:minSdkVersion="21"
+            android:targetSdkVersion="24" />
+  <uses-permission android:name="android.permission.ACCESS_SUPERUSER" />
+  <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+  <uses-permission android:name="android.permission.READ_CLIPBOARD" />
+  <uses-permission android:name="android.permission.WRITE_CLIPBOARD" />
+  <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+  <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+  <uses-permission android:name="android.permission.WRITE_MEDIA_STORAGE" />
+  <uses-permission android:name="android.permission.VIBRATE" />
+  <uses-permission android:name="android.permission.INTERNET" />
+  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+  <uses-permission android:name="android.permission.GET_TASKS" />
+  <uses-permission android:name="android.permission.REAL_GET_TASKS" />
+  <uses-permission android:name="android.permission.GET_DETAILED_TASKS" />
+  <uses-permission android:name="android.permission.INTERACT_ACROSS_USERS" />
+  <uses-permission android:name="android.permission.INTERACT_ACROSS_USERS_FULL" />
+  <uses-permission android:name="android.permission.READ_LOGS" />
+  <uses-permission android:name="android.permission.UPDATE_APP_OPS_STATS" />
+  <uses-permission android:name="android.permission.CHANGE_COMPONENT_ENABLED_STATE" />
+  <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
+  <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+  <uses-feature android:name="android.hardware.screen.portrait"
+                android:required="false" />
+  <uses-feature android:name="android.software.leanback"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.touchscreen"
+                android:required="false" />
+  <uses-feature android:name="android.permission.ACCESS_FINE_LOCATION"
+                android:required="false" />
+  <uses-feature android:name="android.hardware.telephony"
+                android:required="false" />
+  <uses-feature android:name="android.permission.RECORD_AUDIO"
+                android:required="false" />
+  <instrumentation android:name="org.vekendian.nexus.Instrumentation"
+                   android:targetPackage="org.vekendian.nexus" />
+  <application android:theme="@style/FixTheme"
+               android:label="Nexus"
+               android:icon="@drawable/ic_gg_48dp"
+               android:name="org.vekendian.nexus.Application"
+               android:allowBackup="true"
+               android:hardwareAccelerated="false"
+               android:isGame="true"
+               android:extractNativeLibs="false"
+               plague="white">
+    <meta-data android:name="android.max_aspect"
+               android:value="3.0" />
+    <receiver android:name="org.vekendian.nexus.Receiver"
+              android:enabled="true"
+              android:exported="true">
+      <intent-filter>
+        <action android:name="org.vekendian.nexus" />
+      </intent-filter>
+    </receiver>
+    <activity android:label="Nexus"
+              android:icon="@mipmap/ic_sw_48dp"
+              android:name="org.vekendian.nexus.MainActivity"
+              android:launchMode="singleInstance"
+              android:configChanges="locale|density|fontScale|keyboard|keyboardHidden|layoutDirection|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode"
+              android:hardwareAccelerated="false"
+              android:banner="@drawable/tv_sw">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+      </intent-filter>
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+      </intent-filter>
+    </activity>
+    <activity android:label="Nexus"
+              android:icon="@mipmap/ic_hw_48dp"
+              android:name="org.vekendian.nexus.ActivityMain"
+              android:launchMode="singleInstance"
+              android:configChanges="locale|density|fontScale|keyboard|keyboardHidden|layoutDirection|mcc|mnc|navigation|orientation|screenLayout|screenSize|smallestScreenSize|touchscreen|uiMode"
+              android:hardwareAccelerated="true"
+              android:banner="@drawable/tv_hw" />
+    <provider android:name="org.vekendian.nexus.FileProvider"
+              android:exported="false"
+              android:authorities="org.vekendian.nexus"
+              android:grantUriPermissions="true" />
+    <service android:name="org.vekendian.nexus.AnalyticsService"
+             android:exported="false" />
+    <activity android:theme="@style/FixTheme"
+              android:name="org.vekendian.nexus.ModulePicker"
+              android:exported="false"
+              android:excludeFromRecents="true" />
+  </application>
+</manifest>
